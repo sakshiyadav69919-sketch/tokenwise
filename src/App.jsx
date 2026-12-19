@@ -49,12 +49,12 @@ const qualityThresholds = {
   Coding: {
     Standard: 54,
     High: 55,
-    Maximum: 57,
+    Maximum: 57.7,
   },
   Reasoning: {
     Standard: 88,
     High: 92,
-    Maximum: 93.0,
+    Maximum: 92.8,
   },
 };
   const [result, setResult] = useState(null);

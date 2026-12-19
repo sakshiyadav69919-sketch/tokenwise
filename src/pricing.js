@@ -4,7 +4,9 @@ export const modelPricing = {
     inputPrice: 2.50,
     cachedInputPrice: 0.25,
     outputPrice: 15.00,
-    batchSupported: false,
+    batchSupported: true,
+    batchInputPrice: 1.25,
+    batchOutputPrice: 7.50,
   },
 
   "gpt-5.2": {
