@@ -143,7 +143,7 @@ export const modelPricing = {
 "qwen/qwen3.8-27b": {
   provider: "Groq",
   inputPrice: 0.80,
-  cachedInputPrice: 0.80,
+  cachedInputPrice: null,
   outputPrice: 4.00,
   batchSupported: false,
 },
