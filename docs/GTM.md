@@ -1,58 +1,109 @@
 # TokenWise — Go-to-Market Strategy
 
-## 1. Target Audience
+## 1. Product Overview
 
-TokenWise is designed for:
+TokenWise is an LLM cost optimization tool that helps businesses estimate their monthly AI API expenses and identify potential savings.
 
-- Startups building AI-powered products.
-- Developers using LLM APIs.
-- Small businesses integrating AI into their workflows.
-- Technical teams managing recurring LLM expenses.
+It focuses on three major optimization opportunities:
+- Choosing cost-effective models.
+- Using prompt caching where applicable.
+- Using batch processing for workloads that can tolerate delays.
 
-## 2. Problem
+## 2. Target Customers
 
-LLM API costs can become difficult to manage as application usage increases.
+### Primary Customers
+- Early-stage AI startups.
+- SaaS companies using LLM APIs.
+- Developers building AI-powered applications.
+- Small engineering teams managing AI expenses.
 
-Teams may struggle to:
-- Compare models across providers.
-- Understand the impact of input and output token usage.
-- Identify opportunities for caching and batch processing.
-- Estimate monthly and annual AI expenses.
+### Secondary Customers
+- AI consultants.
+- Independent developers.
+- Technical founders exploring multiple LLM providers.
 
-## 3. Proposed Solution
+## 3. Customer Problem
 
-TokenWise provides a simple interface to:
-- Estimate monthly LLM costs.
-- Compare available models.
-- Estimate potential savings from caching and batch processing.
-- Understand cost differences before changing models.
+Companies using multiple LLM providers may struggle with:
+- Comparing model prices.
+- Estimating monthly token expenses.
+- Understanding caching and batch discounts.
+- Selecting economical models without sacrificing quality.
 
-## 4. Customer Acquisition Channels
+TokenWise aims to make these decisions easier through a simple cost estimation interface.
 
-Potential channels include:
+## 4. Value Proposition
 
-- Developer communities.
-- LinkedIn technical posts.
-- GitHub repositories.
-- Startup and founder communities.
-- Technical blogs and tutorials.
+**Know your LLM costs before they become a problem.**
 
-## 5. Initial Launch Strategy
+TokenWise provides:
+- Monthly LLM cost estimates.
+- Model pricing comparisons.
+- Potential caching savings.
+- Potential batch processing savings.
+- A simple interface for exploring different workloads.
 
-1. Publish the application with a public demo.
-2. Share the project in relevant developer communities.
-3. Ask developers to try sample workloads.
-4. Collect feedback about usability and accuracy.
-5. Improve the calculator based on feedback.
+## 5. Positioning
 
-## 6. Success Indicators
+TokenWise is positioned as a lightweight LLM cost estimation and optimization tool.
 
-- Number of website visitors.
-- Number of completed cost calculations.
-- Number of returning users.
-- User feedback and reported issues.
-- Number of users who share the tool.
+It is not currently a production-grade observability or automatic model-routing platform.
 
-## 7. Current Status
+## 6. Go-to-Market Channels
 
-This is a proposed go-to-market strategy. No customer acquisition campaign or user traction is being claimed at this stage.
+### Developer Communities
+- GitHub
+- Reddit developer communities
+- Hacker News
+- Developer Discord communities
+
+### Content Marketing
+- Articles explaining LLM pricing.
+- Comparisons of popular model costs.
+- Tutorials about prompt caching.
+- Guides to batch processing.
+
+### Social Media
+- LinkedIn posts.
+- Short technical demonstrations.
+- Product walkthrough videos.
+
+## 7. Initial Launch Strategy
+
+1. Publish the application and source code.
+2. Share the project with developer communities.
+3. Collect feedback from developers and AI startups.
+4. Identify confusing parts of the calculator.
+5. Improve pricing accuracy and model coverage.
+6. Track usage and customer interest.
+
+## 8. Success Metrics
+
+The following metrics can be tracked after launch:
+
+- Website visitors.
+- Calculator usage.
+- Completed cost estimates.
+- Returning users.
+- Feedback submissions.
+- Potential business inquiries.
+
+No actual customer acquisition or conversion results are claimed at this stage.
+
+## 9. Future Opportunities
+
+- Natural-language workload input.
+- More model providers.
+- Advanced model recommendations.
+- Workload-level cost breakdowns.
+- Automatic model routing.
+- Enterprise-focused cost analysis.
+
+## 10. Current Limitations
+
+The current version is an MVP. It does not yet include:
+- Production customer onboarding.
+- Automated model routing.
+- Live provider API integrations.
+- Backend-based analytics.
+- A complete lead-generation system.
