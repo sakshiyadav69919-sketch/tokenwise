@@ -1,50 +1,44 @@
-# TokenWise — Test Plan
+# TokenWise – Test Report
 
-## 1. Objective
+## Testing Approach
 
-This document defines the test cases used to evaluate the functionality and reliability of the TokenWise LLM Cost Optimizer.
+Manual testing was performed on the deployed TokenWise application.
 
-## 2. Test Cases
+Live URL: https://tokenwise-five.vercel.app/
 
-| ID | Test Scenario | Expected Result | Status |
+## Completed Manual Tests
+
+| Test ID | Test Description | Expected Result | Status |
 |---|---|---|---|
-| TC01 | Select an AI provider | Corresponding models appear | Passed |
-| TC02 | Select a model | Selected model is accepted | Passed |
-| TC03 | Calculate input cost | Correct input cost is displayed | Pending |
-| TC04 | Calculate output cost | Correct output cost is displayed | Pending |
-| TC05 | Calculate total cost | Input and output costs are added correctly | Pending |
-| TC06 | Enter invalid or negative requests | Validation message appears | Pending |
-| TC07 | Enter cache share above 100% | Validation message appears | Pending |
-| TC08 | Enter batch share above 100% | Validation message appears | Pending |
-| TC09 | Select a model without batch support | Batch savings remain zero | Passed |
-| TC10 | Calculate caching and batch savings together | Savings are calculated without exceeding total cost | Pending |
-| TC11 | Select General task type | Benchmark-unavailable message is displayed | Pending |
-| TC12 | Select Coding with Maximum quality | Eligible benchmark-supported model is recommended | Pending |
+| TC01 | Calculate GPT-5.4 workload cost | Monthly cost = $100 | Passed |
+| TC02 | Calculate caching savings for GPT-5.4 | Cache savings = $11.25 | Passed |
+| TC03 | Calculate batch savings for GPT-5.2 | Batch savings = $21.875 | Passed |
 
-## 3. Important Calculation Tests
+## Additional Checks
 
-### No Double-Counting
+| Check | Status |
+|---|---|
+| Homepage loads successfully | Passed |
+| Provider and model selection | Passed |
+| Results displayed after calculation | Passed |
+| Production build using npm run build | Passed |
+| Live deployment on Vercel | Passed |
 
-Verify that:
+## Pending Tests
 
-- Combined optimization savings never exceed total cost.
-- Optimized monthly cost never becomes negative.
-- Savings are calculated using the configured caching and batch assumptions.
+The following areas require further testing:
 
-### Missing Benchmark Data
+- Invalid and missing input validation.
+- Zero and negative input handling.
+- Models without cached-input pricing.
+- Unsupported batch processing.
+- Cache and batch interaction.
+- Cross-provider recommendation accuracy.
+- Automated unit tests.
+- Responsive layout across devices.
 
-Models without benchmark scores must not be presented as quality-verified recommendations.
+## Current Testing Limitations
 
-### Missing Batch Pricing
+Testing so far has been primarily manual. The completed tests do not establish that every provider's pricing or optimization rules are accurate.
 
-Models without batch pricing must not produce NaN values.
-
-## 4. Test Execution Notes
-
-Statuses marked Passed represent checks already performed during development.
-
-Statuses marked Pending must be executed and verified before final submission.
-
-## 5. Conclusion
-
-Testing is intended to verify input validation, cost calculations, optimization estimates, and quality-aware recommendations.
+Further automated and provider-specific tests are required before production use.

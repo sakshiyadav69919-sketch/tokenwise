@@ -1,48 +1,25 @@
-# TokenWise — Build Log
+# TokenWise – Development Log
 
-## Project Overview
-TokenWise is a prototype that estimates LLM usage costs and demonstrates potential cost-saving opportunities through model selection, prompt caching, and batch processing.
+## December 18, 2026
+- Worked on the TokenWise React application.
+- Implemented provider and model selection.
+- Developed workload input fields.
+- Added monthly cost estimation.
+- Worked on pricing and model quality data.
+- Updated project documentation.
 
-## Daily Progress
+## December 19, 2026
+- Improved the homepage styling.
+- Reviewed pricing and optimization calculations.
+- Improved caching and batch savings handling.
+- Built and tested the production application.
+- Connected the GitHub repository to Vercel.
+- Deployed TokenWise successfully.
+- Tested the live cost calculator with sample workloads.
+- Updated README and project documentation.
 
-### Day 1 — [Actual date]
-- Work completed:
-- Files or features changed:
-- Challenges faced:
+## Development Notes
 
-### Day 2 — [Actual date]
-- Work completed:
-- Files or features changed:
-- Challenges faced:
+The project is an evolving MVP. Some assignment requirements, including automated tests, natural-language intake, and backend functionality, remain pending.
 
-### Day 3 — [Actual date]
-- Work completed:
-- Files or features changed:
-- Challenges faced:
-
-### Day 4 — [Actual date]
-- Work completed:
-- Files or features changed:
-- Challenges faced:
-
-### Day 5 — [Actual date]
-- Work completed:
-- Files or features changed:
-- Challenges faced:
-
-### Day 6 — [Actual date]
-- Work completed:
-- Files or features changed:
-- Challenges faced:
-
-## Current Status
-- React-based frontend implemented.
-- Provider and model selection available.
-- Monthly usage cost estimation implemented.
-- Caching and batch savings calculations implemented.
-- Documentation and testing are in progress.
-
-## Known Limitations
-- Natural-language workload intake is not implemented.
-- Pricing and benchmark coverage need further verification.
-- No backend or lead-capture system is implemented.
+Additional development dates should only be added when supported by actual work and Git history.

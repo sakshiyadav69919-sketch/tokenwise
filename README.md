@@ -1,76 +1,95 @@
-# TokenWise — LLM Cost Optimizer
+# TokenWise – LLM Cost Optimizer
 
-TokenWise is a React-based web application that helps estimate monthly costs for Large Language Model (LLM) usage. It allows users to select an AI provider and model, enter workload details, and explore potential cost-saving opportunities.
+**Live Demo:** https://tokenwise-five.vercel.app/  
+**GitHub Repository:** https://github.com/sakshiyadav69919-sketch/tokenwise
+
+## Overview
+
+TokenWise is a web-based LLM Cost Optimizer that helps users estimate monthly AI API expenses and explore potential savings through model selection, prompt caching, and batch processing.
+
+It provides a simple interface where users can enter their expected AI workload and compare estimated costs.
 
 ## Features
 
-- **Multi-provider support:** Model options from OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and Groq.
-- **Cost estimation:** Estimates monthly input and output token costs.
-- **Caching estimates:** Calculates potential savings based on repeated input tokens.
-- **Batch processing estimates:** Estimates potential savings for workloads that can be processed in batches.
-- **Model comparison:** Compares available models from the selected provider.
-- **Quality requirements:** Includes configurable quality thresholds for supported benchmark-based comparisons.
-- **Cost-saving recommendations:** Displays estimated savings and optimized costs.
+- Provider and model selection.
+- Monthly API request estimation.
+- Average input and output token configuration.
+- Task type and quality requirement selection.
+- Prompt caching savings estimation.
+- Batch processing savings estimation.
+- Monthly cost and optimization breakdown.
+- Model cost comparison within the selected provider.
+- Responsive, dark-themed interface.
 
-## Tech Stack
+## Supported Providers
+
+- OpenAI
+- Anthropic
+- Google Gemini
+- Mistral
+- DeepSeek
+- Groq
+
+## Technology Stack
 
 - React
 - JavaScript
 - Vite
-- HTML
 - CSS
+- Git and GitHub
+- Vercel
 
 ## Getting Started
 
-Follow these steps to run TokenWise locally.
+### Prerequisites
 
-### 1. Clone the repository
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sakshiyadav69919-sketch/tokenwise.git
 ```
 
-### 2. Open the project folder
+Move into the project directory:
 
 ```bash
 cd tokenwise
 ```
 
-### 3. Install dependencies
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal, usually:
+Open the local URL displayed in your terminal.
 
-```text
-http://localhost:5173
+### Production Build
+
+To create a production build:
+
+```bash
+npm run build
 ```
+
+The generated production files are stored in the `dist` directory.
 
 ## Project Structure
 
 ```text
 tokenwise/
-├── docs/
-│   ├── ARCHITECTURE.md
-│   ├── BUILD_LOG.md
-│   ├── CUSTOMER_CONVERSATIONS.md
-│   ├── GTM.md
-│   ├── LANDING_COPY.md
-│   ├── METRICS.md
-│   ├── MODEL_TIERS.md
-│   ├── PRICING_SOURCES.md
-│   ├── PROMPTS.md
-│   ├── RETRO.md
-│   ├── TESTS.md
-│   └── UNIT_ECONOMICS.md
+├── public/
 ├── src/
 │   ├── App.jsx
 │   ├── App.css
@@ -78,41 +97,50 @@ tokenwise/
 │   ├── main.jsx
 │   ├── pricing.js
 │   └── modelQuality.js
+├── docs/
 ├── index.html
 ├── package.json
 └── README.md
 ```
 
-## Documentation
+## How It Works
 
-Additional project documentation is available in the `docs/` folder:
+1. Select an AI provider.
+2. Select a model.
+3. Enter monthly requests and average token usage.
+4. Specify caching and batch processing percentages.
+5. Select the task type and quality requirement.
+6. Calculate estimated costs and potential savings.
 
-- `ARCHITECTURE.md` — Application architecture and design decisions.
-- `BUILD_LOG.md` — Development progress.
-- `CUSTOMER_CONVERSATIONS.md` — Customer interview records.
-- `GTM.md` — Go-to-market strategy.
-- `LANDING_COPY.md` — Product landing-page content.
-- `METRICS.md` — Product success metrics.
-- `MODEL_TIERS.md` — Model classifications.
-- `PRICING_SOURCES.md` — Pricing references and assumptions.
-- `PROMPTS.md` — Proposed natural-language intake prompts.
-- `RETRO.md` — Project retrospective.
-- `TESTS.md` — Test cases and validation status.
-- `UNIT_ECONOMICS.md` — Business model and financial assumptions.
+The cost calculations are performed using JavaScript and locally configured pricing data.
 
-## Important Notes and Limitations
+## Current Limitations
 
-- Cost results are estimates and may differ from actual provider invoices.
-- Pricing and model availability can change over time.
-- Caching and batch-processing savings depend on provider-specific conditions.
-- Benchmark-based quality comparisons are currently limited to the models with benchmark data in the application.
-- Model comparisons are currently limited to the selected provider.
-- Natural-language LLM intake and backend integrations are not implemented in this prototype.
+- Pricing information is maintained locally and requires regular updates.
+- Provider-specific pricing and caching rules may differ.
+- Benchmark coverage is currently limited.
+- Natural-language workload intake is not yet integrated.
+- Backend services and lead capture are not implemented.
+- Recommendations should be treated as estimates, not guaranteed savings.
 
-## Project Status
+Refer to the `docs` folder for architecture, pricing sources, model tiers, testing plans, and future improvements.
 
-TokenWise is an early-stage working prototype. The project focuses on deterministic cost calculations, model comparisons, and estimated optimization opportunities.
+## Deployment
 
-## AI Tool Disclosure
+TokenWise is deployed using Vercel.
 
-AI tools were used as development assistance during the project. Implementation decisions, project configuration, and final validation remain the responsibility of the developer.
+**Live Website:** https://tokenwise-five.vercel.app/
+
+## Future Improvements
+
+- Integrate natural-language workload intake.
+- Expand benchmark coverage.
+- Improve provider-specific optimization rules.
+- Add annual savings visualizations.
+- Introduce multi-workload cost analysis.
+- Add automated tests and CI.
+- Improve pricing update and verification workflows.
+
+## Author
+
+Developed as part of the Web Development Intern Assignment – Round 1.
