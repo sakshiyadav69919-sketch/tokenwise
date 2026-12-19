@@ -1,34 +1,25 @@
-# TokenWise – LLM Cost Optimizer
+# TokenWise — LLM Cost Optimizer
 
-**Live Demo:** https://tokenwise-five.vercel.app/  
-**GitHub Repository:** https://github.com/sakshiyadav69919-sketch/tokenwise
+TokenWise is a web-based LLM cost estimation tool built with React and Vite. It helps developers and teams estimate monthly API costs and explore potential savings through prompt caching and batch processing.
 
-## Overview
+## Live Demo
 
-TokenWise is a web-based LLM Cost Optimizer that helps users estimate monthly AI API expenses and explore potential savings through model selection, prompt caching, and batch processing.
+[Open TokenWise](https://tokenwise-five.vercel.app/)
 
-It provides a simple interface where users can enter their expected AI workload and compare estimated costs.
+## GitHub Repository
+
+[View Source Code](https://github.com/sakshiyadav69919-sketch/tokenwise)
 
 ## Features
 
-- Provider and model selection.
-- Monthly API request estimation.
-- Average input and output token configuration.
-- Task type and quality requirement selection.
-- Prompt caching savings estimation.
-- Batch processing savings estimation.
-- Monthly cost and optimization breakdown.
-- Model cost comparison within the selected provider.
-- Responsive, dark-themed interface.
-
-## Supported Providers
-
-- OpenAI
-- Anthropic
-- Google Gemini
-- Mistral
-- DeepSeek
-- Groq
+- Provider and model selection across six providers.
+- Monthly input and output token cost estimation.
+- Estimated caching savings where pricing data is available.
+- Estimated batch processing savings for supported models.
+- Combined optimization calculations designed to avoid double-counting.
+- Available benchmark information for selected OpenAI models.
+- Automated calculation tests.
+- GitHub Actions CI workflow.
 
 ## Technology Stack
 
@@ -36,38 +27,31 @@ It provides a simple interface where users can enter their expected AI workload 
 - JavaScript
 - Vite
 - CSS
-- Git and GitHub
+- Vitest
+- GitHub Actions
 - Vercel
 
-## Getting Started
+## Quick Start
 
-### Prerequisites
-
-- Node.js
-- npm
-- Git
-
-### Installation
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/sakshiyadav69919-sketch/tokenwise.git
 ```
 
-Move into the project directory:
+### 2. Open the project
 
 ```bash
 cd tokenwise
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
@@ -75,72 +59,88 @@ npm run dev
 
 Open the local URL displayed in your terminal.
 
-### Production Build
+### 5. Run tests
 
-To create a production build:
+```bash
+npm test
+```
+
+### 6. Run lint
+
+```bash
+npm run lint
+```
+
+### 7. Create a production build
 
 ```bash
 npm run build
 ```
 
-The generated production files are stored in the `dist` directory.
+## Deployment
 
-## Project Structure
+The application is deployed on Vercel.
 
-```text
-tokenwise/
-├── public/
-├── src/
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   ├── main.jsx
-│   ├── pricing.js
-│   └── modelQuality.js
-├── docs/
-├── index.html
-├── package.json
-└── README.md
-```
+To deploy your own copy:
 
-## How It Works
+1. Push the project to GitHub.
+2. Import the repository into Vercel.
+3. Keep the framework preset as Vite.
+4. Use `npm run build` as the build command.
+5. Use `dist` as the output directory.
+6. Deploy the application.
 
-1. Select an AI provider.
-2. Select a model.
-3. Enter monthly requests and average token usage.
-4. Specify caching and batch processing percentages.
-5. Select the task type and quality requirement.
-6. Calculate estimated costs and potential savings.
+No environment variables are currently required.
 
-The cost calculations are performed using JavaScript and locally configured pricing data.
+## Project Decisions
+
+### 1. React with Vite
+
+React was selected to build reusable interface components and manage application state. Vite provides a straightforward development and production build workflow.
+
+### 2. JavaScript instead of TypeScript
+
+JavaScript was used to keep the implementation manageable while developing the prototype. TypeScript would be a useful improvement for stronger type safety.
+
+### 3. Deterministic cost calculations
+
+Cost calculations are performed using JavaScript rather than an LLM. This keeps the calculation logic predictable and testable.
+
+### 4. Local pricing configuration
+
+Pricing information is stored in a dedicated JavaScript module. This keeps pricing separate from the interface, although it requires manual maintenance.
+
+### 5. Frontend-first implementation
+
+The current version focuses on the calculator and its core estimation logic. Backend services and lead capture were left outside the current implementation scope.
+
+## Testing and CI
+
+The project includes nine automated calculation tests using Vitest.
+
+GitHub Actions runs:
+
+- Dependency installation
+- Automated tests
+- ESLint
+- Production build
 
 ## Current Limitations
 
-- Pricing information is maintained locally and requires regular updates.
-- Provider-specific pricing and caching rules may differ.
-- Benchmark coverage is currently limited.
-- Natural-language workload intake is not yet integrated.
-- Backend services and lead capture are not implemented.
-- Recommendations should be treated as estimates, not guaranteed savings.
+- Natural-language workload intake is not implemented.
+- Pricing data is stored locally and is not dynamically updated.
+- Benchmark coverage is limited to selected OpenAI models.
+- Provider-specific caching and batch rules are simplified estimates.
+- Model routing and committed-capacity discounts are not implemented.
+- There is no backend, email capture or report-saving service.
+- Multi-line workload analysis and shareable report URLs are not implemented.
 
-Refer to the `docs` folder for architecture, pricing sources, model tiers, testing plans, and future improvements.
+## Screenshots and Demo
 
-## Deployment
+Add at least three screenshots of the deployed application here before submission.
 
-TokenWise is deployed using Vercel.
+Add the demo video link here before submission.
 
-**Live Website:** https://tokenwise-five.vercel.app/
+## Disclaimer
 
-## Future Improvements
-
-- Integrate natural-language workload intake.
-- Expand benchmark coverage.
-- Improve provider-specific optimization rules.
-- Add annual savings visualizations.
-- Introduce multi-workload cost analysis.
-- Add automated tests and CI.
-- Improve pricing update and verification workflows.
-
-## Author
-
-Developed as part of the Web Development Intern Assignment – Round 1.
+TokenWise provides estimates based on configured pricing data and assumptions. Actual provider billing and savings may differ.

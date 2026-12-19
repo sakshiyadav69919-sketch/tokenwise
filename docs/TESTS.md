@@ -1,44 +1,78 @@
-# TokenWise – Test Report
+# TokenWise — Automated Tests
 
-## Testing Approach
+## 1. Testing Setup
 
-Manual testing was performed on the deployed TokenWise application.
+Testing uses Vitest.
 
-Live URL: https://tokenwise-five.vercel.app/
+The cost calculation logic is separated into `src/calculateCosts.js` and tested independently.
 
-## Completed Manual Tests
+Run the tests using:
 
-| Test ID | Test Description | Expected Result | Status |
-|---|---|---|---|
-| TC01 | Calculate GPT-5.4 workload cost | Monthly cost = $100 | Passed |
-| TC02 | Calculate caching savings for GPT-5.4 | Cache savings = $11.25 | Passed |
-| TC03 | Calculate batch savings for GPT-5.2 | Batch savings = $21.875 | Passed |
+```bash
+npm test
+```
 
-## Additional Checks
+## 2. Automated Test Results
 
-| Check | Status |
-|---|---|
-| Homepage loads successfully | Passed |
-| Provider and model selection | Passed |
-| Results displayed after calculation | Passed |
-| Production build using npm run build | Passed |
-| Live deployment on Vercel | Passed |
+The following nine tests passed during the latest reported test run.
 
-## Pending Tests
+| ID | Test Scenario | Result |
+|---|---|---|
+| TC01 | Calculate input, output and total cost | Passed |
+| TC02 | Return zero savings without optimization | Passed |
+| TC03 | Calculate caching savings | Passed |
+| TC04 | Calculate batch savings | Passed |
+| TC05 | Prevent double-counting cache and batch savings | Passed |
+| TC06 | Reject zero monthly requests | Passed |
+| TC07 | Reject percentages above 100 | Passed |
+| TC08 | Reject invalid pricing | Passed |
+| TC09 | Return no caching savings when caching is unavailable | Passed |
 
-The following areas require further testing:
+## 3. Important Calculation Safeguards
 
-- Invalid and missing input validation.
-- Zero and negative input handling.
-- Models without cached-input pricing.
-- Unsupported batch processing.
-- Cache and batch interaction.
-- Cross-provider recommendation accuracy.
-- Automated unit tests.
-- Responsive layout across devices.
+The calculation module checks:
 
-## Current Testing Limitations
+- Numeric input validity.
+- Positive monthly request counts.
+- Non-negative token counts.
+- Valid percentage ranges.
+- Valid model pricing.
+- Availability of caching and batch pricing.
+- Optimization savings not exceeding total cost.
 
-Testing so far has been primarily manual. The completed tests do not establish that every provider's pricing or optimization rules are accurate.
+## 4. Additional Manual Checks
 
-Further automated and provider-specific tests are required before production use.
+The following application-level checks were also performed during development:
+
+- Provider and model selection.
+- Local calculator operation.
+- Deployed calculator operation.
+- Model comparison display.
+- GitHub Actions CI execution.
+- Production build.
+
+These are manual or workflow checks, not additional automated unit tests.
+
+## 5. CI Pipeline
+
+GitHub Actions runs the following commands:
+
+```bash
+npm ci
+npm test
+npm run lint
+npm run build
+```
+
+The latest reported CI run completed successfully.
+
+## 6. Limitations
+
+- The current automated suite primarily tests the calculation module.
+- Natural-language intake validation is not tested because that feature is not implemented.
+- Full end-to-end browser automation has not been added.
+- Provider pricing accuracy requires separate verification.
+
+## 7. Conclusion
+
+Nine automated calculation tests passed in the latest reported test run. The test suite focuses on cost accuracy, optimization calculations and invalid-input handling.

@@ -2,22 +2,13 @@
 
 ## 1. Purpose
 
-This document describes the model categories currently supported by TokenWise.
+This document records the model classifications used by TokenWise.
 
-Models are grouped by provider and their intended capability tier. These groupings are application classifications, not official provider quality rankings.
+The labels Flagship, Mid-tier and Smaller model are application-level classifications. They are not claims of benchmark superiority.
 
-## 2. Supported Providers
+## 2. Supported Providers and Models
 
-TokenWise currently includes six providers:
-
-1. OpenAI
-2. Anthropic
-3. Google Gemini
-4. Mistral
-5. DeepSeek
-6. Groq
-
-## 3. OpenAI Models
+### OpenAI
 
 | Model | Application Tier |
 |---|---|
@@ -25,9 +16,7 @@ TokenWise currently includes six providers:
 | GPT-5.2 | Mid-tier |
 | GPT-5.4 Mini | Smaller model |
 
-Benchmark information is currently stored for these three models.
-
-## 4. Anthropic Models
+### Anthropic
 
 | Model | Application Tier |
 |---|---|
@@ -35,9 +24,7 @@ Benchmark information is currently stored for these three models.
 | Claude Sonnet 5.5 | Mid-tier |
 | Claude Haiku 5.5 | Smaller model |
 
-Benchmark scores have not yet been added.
-
-## 5. Google Gemini Models
+### Google Gemini
 
 | Model | Application Tier |
 |---|---|
@@ -45,46 +32,50 @@ Benchmark scores have not yet been added.
 | Gemini 3.8 Flash | Mid-tier |
 | Gemini 3.5 Flash-Lite | Smaller model |
 
-Benchmark scores have not yet been added.
-
-## 6. Mistral Models
+### Mistral
 
 | Model | Application Tier |
 |---|---|
 | Mistral Large 4 | Flagship |
-| Mistral Small 4 | Mid-tier |
-| Ministral 3 (3B) | Smaller model |
+| Mistral Small Latest | Mid-tier |
+| Ministral 3B | Smaller model |
 
-Benchmark scores have not yet been added.
-
-## 7. DeepSeek Models
+### DeepSeek
 
 | Model | Application Tier |
 |---|---|
 | DeepSeek V4 Pro | Flagship |
-| DeepSeek V4.1 Flash | Smaller model |
+| DeepSeek Flash | Smaller model |
 
-Benchmark scores have not yet been added.
+Only two DeepSeek model entries are currently configured. A third tier has not been invented.
 
-## 8. Groq Models
+### Groq
 
 | Model | Application Tier |
 |---|---|
 | GPT OSS 120B | Flagship |
-| GPT OSS 20B | Smaller model |
 | Qwen 3.8 27B | Mid-tier |
+| GPT OSS 20B | Smaller model |
 
-Benchmark scores have not yet been added.
+## 3. Benchmark Evidence
 
-## 9. Quality Evidence Limitations
+Benchmark information is currently stored only for selected OpenAI models.
 
-Benchmark information is currently available only for selected OpenAI models.
+The application records benchmark names, scores, configurations and source references in `src/modelQuality.js`.
 
-The application does not assume that models without benchmark data have equivalent quality or performance.
+Other models do not currently have verified benchmark scores in the application.
 
-## 10. Future Improvements
+## 4. Important Limitations
 
-- Add verified benchmark results for additional providers.
-- Record benchmark configurations and source links.
-- Update model availability and pricing regularly.
-- Improve cross-provider quality comparisons.
+- Application tiers do not establish equivalent quality across providers.
+- Benchmark results from different tasks and configurations should not be treated as directly interchangeable.
+- No unsupported benchmark scores have been invented.
+- Model availability and naming should be rechecked before future releases.
+- Quality comparisons should be expanded using public benchmarks and provider documentation.
+
+## 5. Future Improvements
+
+- Add verified benchmarks for more providers.
+- Add task-specific quality evaluations.
+- Record benchmark configurations and dates.
+- Improve cross-provider model recommendations.
