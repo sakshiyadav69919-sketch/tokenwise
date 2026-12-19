@@ -2,54 +2,73 @@
 
 ## 1. Purpose
 
-These metrics will help evaluate whether TokenWise is useful, reliable, and easy to use.
+This document defines the metrics that can be used to evaluate TokenWise product usage, performance, and business potential.
 
-## 2. Acquisition Metrics
-
-| Metric | Meaning |
-|---|---|
-| Website Visitors | Number of people visiting TokenWise |
-| Traffic Sources | Where visitors come from |
-| GitHub Visits | Interest in the project's repository |
-
-## 3. Engagement Metrics
+## 2. Product Usage Metrics
 
 | Metric | Meaning |
 |---|---|
-| Calculations Started | Number of users starting a cost calculation |
-| Calculations Completed | Number of successful calculations |
-| Completion Rate | Completed calculations divided by started calculations |
-| Returning Users | Users who revisit the application |
+| Website Visitors | Number of visitors |
+| Calculator Starts | Users beginning a calculation |
+| Calculations Completed | Successfully completed estimates |
+| Model Comparisons | Number of model comparisons |
+| Returning Users | Users returning to the application |
 
-## 4. Product Quality Metrics
+## 3. Product Performance Metrics
 
-| Metric | Meaning |
-|---|---|
-| Calculation Accuracy | Whether calculated costs match expected results |
-| Validation Errors | Number of invalid inputs rejected |
-| Calculation Failures | Number of unsuccessful calculations |
-| User Feedback | Issues and suggestions reported by users |
+- Page loading time.
+- Calculation response time.
+- Application error rate.
+- Successful production builds.
+- Automated test pass rate.
 
-## 5. Business Metrics
+## 4. Business Metrics
 
-Potential future metrics include:
+- Monthly Recurring Revenue.
+- Customer Acquisition Cost.
+- Customer Lifetime Value.
+- Free-to-paid conversion.
+- Customer retention.
+- Monthly churn.
 
-- Monthly Active Users (MAU).
-- Free-to-paid conversion rate.
-- Customer Acquisition Cost (CAC).
-- Average Revenue Per User (ARPU).
-- Customer Retention Rate.
+## 5. Current Development Status
 
-## 6. Current Measurement Status
+Currently implemented:
+- Cost calculation logic.
+- Model and provider selection.
+- Caching savings estimates.
+- Batch savings estimates.
+- Automated calculation tests.
+- GitHub Actions CI.
 
-TokenWise is currently a prototype.
+Not currently implemented:
+- Production analytics integration.
+- User accounts.
+- Subscription payments.
+- Customer conversion tracking.
+- Lead capture.
 
-No verified analytics, user traffic, conversion, revenue, or retention data are available yet. These metrics are proposed for tracking after deployment.
+## 6. Testing Metrics
 
-## 7. Future Improvements
+The current automated test suite contains nine calculation tests.
 
-- Add privacy-conscious website analytics.
-- Track successful calculations.
-- Collect optional user feedback.
-- Monitor calculation errors.
-- Review product performance regularly.
+The project also uses GitHub Actions to run:
+- Automated tests.
+- ESLint.
+- Production build.
+
+## 7. Future Measurement Plan
+
+After adding analytics, TokenWise can measure:
+
+1. How many visitors use the calculator.
+2. Which providers are selected most frequently.
+3. How many calculations are completed.
+4. Which optimization features are explored.
+5. Whether users return to the application.
+
+## 8. Data Accuracy
+
+No actual traffic, revenue, conversion, or retention figures are claimed in this document.
+
+Metrics should only be reported after collecting real application data.

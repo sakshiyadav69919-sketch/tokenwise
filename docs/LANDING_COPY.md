@@ -1,64 +1,49 @@
-# TokenWise — Landing Page Copy
+# TokenWise
 
-## Hero Section
+## Stop Guessing Your AI Costs.
 
-### Make Your LLM Costs Smarter.
+Understand your LLM spending. Compare models. Discover opportunities to optimize your monthly AI expenses.
 
-Understand your AI spending. Compare models. Discover potential savings.
+TokenWise helps developers and businesses estimate LLM costs across multiple providers through one simple interface.
 
-TokenWise helps developers estimate monthly LLM API costs and explore cost optimization opportunities through model comparisons, prompt caching, and batch processing.
+### Understand Your Spending
 
-**Primary CTA:** Calculate My LLM Costs
+Estimate monthly API expenses using:
+- Monthly request volume.
+- Average input tokens.
+- Average output tokens.
+- Model pricing.
 
-**Secondary CTA:** Explore Features
+### Find Optimization Opportunities
 
-## The Problem
+Explore potential savings through:
+- More economical model choices.
+- Prompt caching.
+- Batch processing.
 
-### AI Costs Can Add Up Quickly.
+### Compare Multiple Providers
 
-As your application grows, managing LLM expenses becomes increasingly important.
+Explore models from:
+- OpenAI
+- Anthropic
+- Google Gemini
+- Mistral
+- DeepSeek
+- Groq
 
-- Different models have different pricing.
-- Input and output tokens affect costs.
-- Repeated prompts may create caching opportunities.
-- Batch processing may reduce costs for eligible workloads.
+### Make Better AI Cost Decisions
 
-## Features
+Get a clearer picture of your estimated monthly expenses before scaling your AI application.
 
-### 1. Cost Calculator
-Estimate monthly LLM API expenses using your workload details.
+**CTA: Calculate Your AI Costs**
 
-### 2. Model Comparison
-Compare available models and their estimated costs.
+### Why TokenWise?
 
-### 3. Caching Optimization
-Explore potential savings from repeated input content.
+- Simple cost estimation.
+- Multiple model providers.
+- Transparent calculations.
+- Optimization-focused approach.
 
-### 4. Batch Processing
-Estimate potential savings when workloads can wait for batch processing.
+### Important Note
 
-## How It Works
-
-1. Select your AI provider and model.
-2. Enter your monthly usage details.
-3. Calculate your estimated costs.
-4. Explore potential optimization opportunities.
-
-## Who Is It For?
-
-- Developers building AI applications.
-- Startups using LLM APIs.
-- Small teams managing AI expenses.
-- Businesses exploring LLM cost optimization.
-
-## Call to Action
-
-### Take Control of Your AI Spending.
-
-Start estimating your LLM costs with TokenWise.
-
-**CTA:** Try TokenWise
-
-## Disclaimer
-
-All cost and savings figures are estimates based on configured pricing data and assumptions. Actual charges may vary by provider, model, usage, and pricing conditions.
+TokenWise provides estimates based on configured pricing and workload assumptions. Actual provider charges may differ.
