@@ -46,6 +46,8 @@ main {
 main h1 {
   font-size: 58px;
   margin-bottom: 22px;
+  color: #FFFFFF;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
 }
 
 main p {
