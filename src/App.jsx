@@ -1,3 +1,4 @@
+import { calculateCosts } from "./calculateCosts";
 import { modelQuality } from "./modelQuality";
 import { modelPricing } from "./pricing";
 import { useState } from "react";
@@ -95,79 +96,23 @@ if (!selectedModel) {
 
 }
 
-const inputCost =
-  (Number(requests) * Number(inputTokens) / 1000000) *
-  selectedModel.inputPrice;
-
-const outputCost =
-  (Number(requests) * Number(outputTokens) / 1000000) *
-  selectedModel.outputPrice;
-
-const totalCost = inputCost + outputCost;
-const cachedTokens =
-  Number(requests) *
-  Number(inputTokens) *
-  (Number(cacheShare) / 100);
-
-const cacheSavings =
-  selectedModel.cacheWritePrice !== undefined
-    ? Math.max(
-        0,
-        (cachedTokens / 1000000) * selectedModel.inputPrice -
-          (
-            (cachedTokens / Number(requests)) *
-            (
-              selectedModel.cacheWritePrice +
-              (Number(requests) - 1) *
-                selectedModel.cachedInputPrice
-            )
-          ) / 1000000
-      )
-    : (cachedTokens / 1000000) *
-      (selectedModel.inputPrice - selectedModel.cachedInputPrice);
-const batchRequests =
-  Number(requests) * (Number(batchShare) / 100);
-
-const nonCachedInputTokens =
-  Number(inputTokens) * (1 - Number(cacheShare) / 100);
-
-const batchSavings = selectedModel.batchSupported &&
-  selectedModel.batchInputPrice !== undefined &&
-  selectedModel.batchCachedInputPrice !== undefined &&
-  selectedModel.batchOutputPrice !== undefined
-  ? (
-      (
-        batchRequests *
-        nonCachedInputTokens *
-        (selectedModel.inputPrice - selectedModel.batchInputPrice)
-      ) +
-      (
-        batchRequests *
-        Number(inputTokens) *
-        (Number(cacheShare) / 100) *
-        (selectedModel.cachedInputPrice -
-          selectedModel.batchCachedInputPrice)
-      ) +
-      (
-        batchRequests *
-        Number(outputTokens) *
-        (selectedModel.outputPrice - selectedModel.batchOutputPrice)
-      )
-    ) / 1000000
-  : 0;
-  const optimizationSavings = Math.min(
+const {
+  inputCost,
+  outputCost,
   totalCost,
-  cacheSavings + batchSavings
-);
-
-const optimizedCost = Math.max(
-  0,
-  totalCost - optimizationSavings
-);
-const optimizationSavingsPercentage =
-  totalCost > 0
-    ? (optimizationSavings / totalCost) * 100
-    : 0;
+  cacheSavings,
+  batchSavings,
+  optimizationSavings,
+  optimizedCost,
+  optimizationSavingsPercentage,
+} = calculateCosts({
+  requests,
+  inputTokens,
+  outputTokens,
+  cacheShare,
+  batchShare,
+  prices: selectedModel,
+});
 const comparison = Object.entries(modelPricing)
   .filter(([, prices]) => prices.provider === provider)
   .map( 
