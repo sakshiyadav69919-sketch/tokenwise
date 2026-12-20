@@ -1,89 +1,154 @@
+/* ==============================
+   GLOBAL
+============================== */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background: #080d1a;
-  color: white;
+html {
+  scroll-behavior: smooth;
 }
 
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: #080d1a;
+  color: #eef2ff;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
 nav {
-  height: 80px;
+  height: 76px;
+  padding: 0 7%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 0 8%;
+  justify-content: space-between;
+  background: rgba(8, 13, 26, 0.95);
   border-bottom: 1px solid #202b40;
 }
 
 nav h2 {
-  color: #6c8cff;
-  font-size: 26px;
+  color: #829cff;
+  font-size: 27px;
+  font-weight: 750;
+  letter-spacing: -1px;
 }
 
-button {
+.nav-button {
   background: #526fff;
   color: white;
-  border: none;
-  padding: 13px 24px;
-  border-radius: 8px;
-  font-size: 15px;
-  cursor: pointer;
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
 }
 
-button:hover {
+.nav-button:hover {
   background: #3855df;
 }
 
+/* ==============================
+   MAIN AND HERO
+============================== */
+
 main {
+  width: 100%;
+  max-width: 1160px;
+  margin: auto;
+  padding: 85px 24px;
   text-align: center;
-  padding: 150px 20px;
+}
+
+.hero {
+  margin-bottom: 65px;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 7px 15px;
+  margin-bottom: 22px;
+  border: 1px solid #344b83;
+  border-radius: 30px;
+  background: rgba(82, 111, 255, 0.1);
+  color: #91a8ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
 }
 
 main h1 {
-  font-size: 58px;
-  margin-bottom: 22px;
-  color: #FFFFFF;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+  color: #ffffff;
 }
 
-main p {
+.hero p {
+  max-width: 680px;
+  margin: auto;
   color: #aab5ca;
-  font-size: 18px;
-  line-height: 1.7;
-  max-width: 650px;
-  margin: 0 auto 35px;
-}
-.workload-card {
-  max-width: 650px;
-  margin: 70px auto 0;
-  padding: 35px;
-  background: #111a2d;
-  border: 1px solid #273653;
-  border-radius: 16px;
-  text-align: left;
+  font-size: 17px;
+  line-height: 1.8;
 }
 
+/* ==============================
+   WORKLOAD FORM
+============================== */
+
+.workload-card {
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+  padding: 38px;
+  background: #111a2d;
+  border: 1px solid #293957;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
 
 .workload-card h2 {
   text-align: center;
-  margin-bottom: 30px;
-  color: #DCE6FF;
-  font-size: 25px;
-  font-weight: 600;
+  color: #e5ebff;
+  font-size: 26px;
+  margin-bottom: 32px;
 }
 
 .form-group {
-  margin-bottom: 22px;
+  margin-bottom: 23px;
 }
 
 .form-group label {
   display: block;
   margin-bottom: 9px;
-  color: #c5cee0;
+  color: #d1daef;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .form-group input,
@@ -93,98 +158,566 @@ main p {
   background: #0b1426;
   border: 1px solid #344563;
   border-radius: 9px;
-  color: #e8eeff;
+  color: #eef2ff;
   font-size: 15px;
   outline: none;
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: 0.2s;
 }
 
 .form-group input:focus,
 .form-group select:focus {
-  border-color: #6c8cff;
-  box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.15);
+  border-color: #718cff;
+  box-shadow: 0 0 0 3px rgba(108, 140, 255, 0.14);
 }
 
-.workload-card button {
-  width: 100%;
-  margin-top: 10px;
-}
-.result-card {
-  max-width: 650px;
-  margin: 35px auto;
-  padding: 30px;
+.form-group select option {
   background: #111a2d;
-  border: 1px solid #526fff;
-  border-radius: 16px;
+}
+
+.helper-text {
+  display: block;
+  margin-top: 8px;
+  color: #91a0bc;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.calculate-button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #526fff, #745cff);
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.calculate-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(82, 111, 255, 0.25);
+}
+
+.error-message {
+  color: #ff8585;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+/* ==============================
+   RESULTS CONTAINER
+============================== */
+
+.result-card {
+  width: 100%;
+  max-width: 1080px;
+  margin: 55px auto;
+  padding: 38px;
+  background: #111a2d;
+  border: 1px solid #34466a;
+  border-radius: 20px;
   text-align: left;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
 }
 
 .result-card h2 {
-  color: #dce6ff;
-  font-size: 24px;
-  margin-bottom: 24px;
+  color: #edf2ff;
+  font-size: 28px;
+  margin-bottom: 28px;
+  letter-spacing: -0.5px;
 }
 
-.result-card p {
-  color: #c5cee0;
-  font-size: 16px;
-  margin-bottom: 15px;
+.section-heading {
+  color: #e4ebff;
+  font-size: 20px;
+  margin: 34px 0 18px;
 }
-.comparison-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 18px;
-  margin-top: 12px;
+
+/* ==============================
+   WORKLOAD SUMMARY
+============================== */
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 35px;
+}
+
+.summary-grid > div {
+  min-width: 0;
+  padding: 19px;
   background: #0b1426;
-  border: 1px solid #273653;
-  border-radius: 10px;
-  color: #dce6ff;
+  border: 1px solid #283852;
+  border-radius: 12px;
+}
+
+.summary-grid span,
+.cost-box span {
+  display: block;
+  color: #91a0bc;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.summary-grid strong {
+  display: block;
+  color: #e8eeff;
   font-size: 15px;
-  transition: border-color 0.2s ease;
+  overflow-wrap: anywhere;
 }
 
-.comparison-row:hover {
-  border-color: #6c8cff;
-}
-.selected-model {
-  border: 1px solid #6c8cff;
-  background: rgba(108, 140, 255, 0.12);
-  box-shadow: 0 0 14px rgba(108, 140, 255, 0.12);
+/* ==============================
+   COST SUMMARY
+============================== */
+
+.cost-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
 }
 
-.selected-model span:first-child::after {
-  content: "  (Currently Selected)";
-  color: #8faaff;
-  font-size: 12px;
-  font-weight: 600;
-}
-.savings-card {
-  margin: 24px 0;
+.cost-box {
   padding: 22px;
+  background: #0b1426;
+  border: 1px solid #293957;
+  border-radius: 13px;
+}
+
+.cost-box strong {
+  display: block;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 750;
+}
+
+.highlight-box {
+  background: rgba(82, 111, 255, 0.12);
+  border-color: #526fff;
+}
+
+.highlight-box strong {
+  color: #91a8ff;
+}
+
+/* ==============================
+   SAVINGS CARDS
+============================== */
+
+.savings-card {
+  margin: 25px 0;
+  padding: 26px;
   background: linear-gradient(
     135deg,
-    rgba(48, 190, 140, 0.12),
-    rgba(108, 140, 255, 0.10)
+    rgba(48, 190, 140, 0.09),
+    rgba(82, 111, 255, 0.09)
   );
-  border: 1px solid rgba(48, 190, 140, 0.4);
-  border-radius: 14px;
+  border: 1px solid rgba(48, 190, 140, 0.3);
+  border-radius: 15px;
 }
 
 .savings-card h3 {
   color: #8ce5c1;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  color: #dce6ff;
+  font-size: 15px;
+}
+
+.breakdown-row strong {
+  color: #8ce5c1;
   font-size: 19px;
+  white-space: nowrap;
+}
+
+.total-row {
+  font-weight: 700;
+}
+
+.annual-card p {
+  margin-bottom: 15px;
+  color: #dce6ff;
+}
+
+.annual-card p strong {
+  color: #8ce5c1;
+  font-size: 23px;
+}
+
+/* ==============================
+   MODEL RECOMMENDATIONS
+============================== */
+
+.recommendation-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.recommendation-row {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 22px;
+  min-width: 0;
+  background: #0b1426;
+  border: 1px solid #344563;
+  border-radius: 13px;
+  transition: 0.2s;
+}
+
+.recommendation-row:hover {
+  border-color: #718cff;
+  transform: translateY(-3px);
+}
+
+.recommendation-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+}
+
+.rank {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: rgba(82, 111, 255, 0.18);
+  color: #9db0ff;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.recommendation-info > div {
+  min-width: 0;
+}
+
+.recommendation-info strong,
+.recommendation-info span {
+  display: block;
+}
+
+.recommendation-info strong {
+  color: #f0f3ff;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.recommendation-info div span {
+  margin-top: 5px;
+  color: #91a0bc;
+  font-size: 13px;
+}
+
+.recommendation-price {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.recommendation-price strong {
+  color: #8ce5c1;
+  font-size: 24px;
+}
+
+.recommendation-price span {
+  color: #91a0bc;
+  font-size: 12px;
+}
+
+/* ==============================
+   BENCHMARK INFORMATION
+============================== */
+
+.benchmark-note {
+  margin: 25px 0;
+  padding: 22px;
+  background: #0b1426;
+  border: 1px solid #344563;
+  border-radius: 12px;
+}
+
+.benchmark-note h3 {
+  color: #dce6ff;
+  font-size: 17px;
   margin-bottom: 12px;
 }
 
-.savings-card p {
-  color: #dce6ff;
-  font-size: 15px;
-  line-height: 1.6;
+.benchmark-note p {
+  color: #c1cce0;
+  margin-bottom: 10px;
+  font-size: 14px;
 }
 
-.savings-card strong {
-  color: #8ce5c1;
-  font-size: 22px;
+.benchmark-note a {
+  display: inline-block;
+  margin: 8px 0;
+  color: #91a8ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.benchmark-note a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   CROSS PROVIDER COMPARISON
+============================== */
+
+.comparison-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.comparison-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 19px 22px;
+  background: #0b1426;
+  border: 1px solid #293957;
+  border-radius: 11px;
+  transition: 0.2s;
+}
+
+.comparison-row:hover {
+  border-color: #718cff;
+  background: #111d35;
+}
+
+.comparison-row > div:first-child {
+  min-width: 0;
+}
+
+.comparison-row > div:first-child strong,
+.comparison-row > div:first-child span {
+  display: block;
+}
+
+.comparison-row > div:first-child strong {
+  color: #edf2ff;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.comparison-row > div:first-child span {
+  color: #91a0bc;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.comparison-price {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 5px;
+}
+
+.comparison-price strong {
+  color: #dce6ff;
+  font-size: 16px;
+}
+
+.comparison-price span {
+  color: #91a0bc;
+  font-size: 13px;
+}
+
+/* ==============================
+   SAVINGS VISUALIZATION
+============================== */
+
+.chart-card {
+  padding: 25px;
+  margin-top: 20px;
+  background: #0b1426;
+  border: 1px solid #293957;
+  border-radius: 13px;
+}
+
+.chart-item {
+  margin-bottom: 23px;
+}
+
+.chart-item:last-child {
+  margin-bottom: 0;
+}
+
+.chart-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+  color: #dce6ff;
+  font-size: 14px;
+}
+
+.chart-label strong {
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.chart-track {
+  height: 12px;
+  width: 100%;
+  overflow: hidden;
+  background: #253149;
+  border-radius: 20px;
+}
+
+.chart-fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.current-fill {
+  background: #718cff;
+}
+
+.optimized-fill {
+  background: #42c99b;
+}
+
+/* ==============================
+   DISCLAIMER AND FOOTER
+============================== */
+
+.disclaimer {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid #293957;
+  color: #91a0bc;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+footer {
+  padding: 28px 20px;
+  border-top: 1px solid #202b40;
+  text-align: center;
+  color: #8190aa;
+  font-size: 13px;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 850px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recommendation-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .result-card {
+    padding: 28px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 580px) {
+  nav {
+    height: 68px;
+    padding: 0 20px;
+  }
+
+  nav h2 {
+    font-size: 23px;
+  }
+
+  main {
+    padding: 55px 15px;
+  }
+
+  main h1 {
+    font-size: 38px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .workload-card,
+  .result-card {
+    padding: 22px 17px;
+    border-radius: 14px;
+  }
+
+  .workload-card h2,
+  .result-card h2 {
+    font-size: 22px;
+  }
+
+  .summary-grid,
+  .cost-grid,
+  .recommendation-list {
+    grid-template-columns: 1fr;
+  }
+
+  .breakdown-row {
+    align-items: flex-start;
+    font-size: 14px;
+  }
+
+  .breakdown-row strong {
+    font-size: 16px;
+  }
+
+  .comparison-row {
+    padding: 15px 12px;
+    gap: 10px;
+  }
+
+  .comparison-row > div:first-child strong {
+    font-size: 13px;
+  }
+
+  .comparison-price {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0;
+  }
+
+  .comparison-price strong {
+    font-size: 14px;
+  }
+
+  .comparison-price span {
+    font-size: 11px;
+  }
+
+  .savings-card {
+    padding: 20px 16px;
+  }
+
+  .chart-card {
+    padding: 18px 13px;
+  }
 }
