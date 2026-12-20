@@ -153,8 +153,12 @@ GitHub Actions runs:
 
 ## Demo Video
 
-Add the public demo video link here after recording and uploading the walkthrough.
+Watch the TokenWise project demonstration:
+
+[▶ Watch TokenWise Demo](https://youtu.be/oeaksfGCut4)
+
 
 ## Disclaimer
 
 TokenWise provides estimates based on configured pricing data and assumptions. Actual provider billing and savings may differ. Model recommendations do not guarantee equivalent quality or performance.
+
