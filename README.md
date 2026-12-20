@@ -18,8 +18,24 @@ TokenWise is a web-based LLM cost estimation tool built with React and Vite. It 
 - Estimated batch processing savings for supported models.
 - Combined optimization calculations designed to avoid double-counting.
 - Available benchmark information for selected OpenAI models.
+- Top three model recommendations based on configured pricing and quality criteria.
+- Cross-provider cost comparison.
 - Automated calculation tests.
 - GitHub Actions CI workflow.
+
+## Application Screenshots
+
+### 1. Homepage
+
+![TokenWise Homepage](screenshots/homepage.png)
+
+### 2. Cost Analysis
+
+![TokenWise Cost Analysis](screenshots/cost-analysis.png)
+
+### 3. Model Recommendations
+
+![TokenWise Model Recommendations](screenshots/recommendations.png)
 
 ## Technology Stack
 
@@ -135,32 +151,10 @@ GitHub Actions runs:
 - There is no backend, email capture or report-saving service.
 - Multi-line workload analysis and shareable report URLs are not implemented.
 
-## Screenshots and Demo
+## Demo Video
 
-Add at least three screenshots of the deployed application here before submission.
-
-Add the demo video link here before submission.
+Add the public demo video link here after recording and uploading the walkthrough.
 
 ## Disclaimer
 
-TokenWise provides estimates based on configured pricing data and assumptions. Actual provider billing and savings may differ.
-## Application Screenshots
-
-### Homepage
-![TokenWise Homepage](screenshots/homepage.png)
-
-### Cost Analysis
-![Cost Analysis](screenshots/cost-analysis.png)
-
-### Model Recommendations
-![Model Recommendations](screenshots/recommendations.png)
-## Application Screenshots
-
-### 1. Homepage
-![TokenWise Homepage](screenshots/homepage.png)
-
-### 2. Cost Analysis
-![TokenWise Cost Analysis](screenshots/cost-analysis.png)
-
-### 3. Model Recommendations
-![TokenWise Model Recommendations](screenshots/recommendations.png)
+TokenWise provides estimates based on configured pricing data and assumptions. Actual provider billing and savings may differ. Model recommendations do not guarantee equivalent quality or performance.
