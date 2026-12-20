@@ -144,3 +144,23 @@ Add the demo video link here before submission.
 ## Disclaimer
 
 TokenWise provides estimates based on configured pricing data and assumptions. Actual provider billing and savings may differ.
+## Application Screenshots
+
+### Homepage
+![TokenWise Homepage](screenshots/homepage.png)
+
+### Cost Analysis
+![Cost Analysis](screenshots/cost-analysis.png)
+
+### Model Recommendations
+![Model Recommendations](screenshots/recommendations.png)
+## Application Screenshots
+
+### 1. Homepage
+![TokenWise Homepage](screenshots/homepage.png)
+
+### 2. Cost Analysis
+![TokenWise Cost Analysis](screenshots/cost-analysis.png)
+
+### 3. Model Recommendations
+![TokenWise Model Recommendations](screenshots/recommendations.png)
